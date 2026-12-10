@@ -1,6 +1,10 @@
 # Changelog
 
-### <cg>v1.4.0</c> (Latest)
+### <cg>v1.4.1</c> (Latest)
+
+* <co>Ported to Geometry Dash 2.209</c>
+
+### <cb>v1.4.0</c>
 
 * <cg>Added</c> setting to sort the icons in the mod.
 * <cg>Added</c> setting if you want the mod button in the shops.
